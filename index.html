@@ -5,7 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NOT WHO? NOT YOU.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="NOT WHO? NOT YOU. Underground house, living art and a change of perspective. Next event: Art Basel X Origins, Miami, Saturday December 5, 2026.">
+<meta name="description" content="NOT WHO? NOT YOU. Sensory experience, live music and fashion. Next event: Miami Art Week X Origins, 179 NW 25th St, Wynwood, Thursday December 3, 2026, 8 PM.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOT WHO? NOT YOU.">
+<meta property="og:title" content="NOT WHO? NOT YOU. · Thu 12.03 · Origins Miami">
+<meta property="og:description" content="Sensory experience, live music and fashion. Miami Art Week X Origins, 179 NW 25th St, Wynwood. Thursday December 3, 8 PM.">
+<meta property="og:image" content="https://ivannaloya.github.io/notwhonotyou/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <meta name="theme-color" content="#0b0b0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -214,10 +224,15 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
 .facts dt{font-family:var(--f-sans);font-weight:900;font-stretch:118%;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding-right:24px;padding-top:15px}
 .facts dd{font-family:var(--f-serif);font-size:19px}
 .ctas{display:flex;flex-wrap:wrap;gap:14px}
-.front-side{margin:0;position:relative;display:grid;justify-items:center;gap:0;padding-top:12px}
-.front-side .lineup{width:100%;max-width:560px;height:auto;transform:rotate(2deg);filter:drop-shadow(0 18px 24px var(--shadow))}
+.front-side{margin:0;min-width:0;position:relative;display:grid;justify-items:center;gap:0;padding-top:12px}
+.lineup-card{position:relative;width:100%;max-width:560px;min-width:0;contain:inline-size;overflow:hidden;aspect-ratio:1;box-sizing:border-box;padding:10% 9% 11%;display:flex;flex-direction:column;justify-content:center;align-items:center;background:url(assets/lineup-paper.webp) center/100% 100% no-repeat;transform:rotate(2deg);filter:drop-shadow(0 18px 24px var(--shadow))}
+.lineup-card .ln{margin:0;font-family:var(--f-display);font-size:60px;line-height:1.02;letter-spacing:.005em;text-transform:uppercase;white-space:nowrap;text-align:center;color:#1b1814;mix-blend-mode:multiply;filter:url(#inkRough)}
+.lineup-card .ln i{font-family:var(--f-sans);font-style:normal;font-weight:900;font-stretch:125%;font-size:.3em;letter-spacing:.1em;color:var(--pink);vertical-align:.95em;padding:0 .2em}
+.facts a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.facts a:hover{background:var(--lime)}
 .front-side .side-strip{width:92%;height:auto;margin-top:-6%;transform:rotate(-3deg);filter:drop-shadow(0 8px 10px var(--shadow))}
 .tagstrip{position:relative;margin-bottom:0;padding:.7em 2.4em .62em;background:url(assets/strip-blank.webp) center/100% 100% no-repeat;font-family:var(--f-display);font-size:clamp(15px,1.65vw,25px);line-height:1.15;letter-spacing:.01em;text-transform:uppercase;color:var(--ink);text-align:center;text-wrap:balance}
+.tagstrip .ts-in{position:relative;display:inline-block;will-change:transform} /* own layer: Chrome drops text inside a rotated element that also has a drop-shadow filter */
 .tagstrip::before,.tagstrip::after{content:"";position:absolute;top:24%;bottom:24%;width:.55em}
 .tagstrip::before{left:1.1em;background:var(--pink)}
 .tagstrip::after{right:1.1em;background:var(--lime)}
@@ -547,9 +562,9 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
         <img class="t-who" src="assets/title-who.webp" alt="NOT WHO?" width="1400" height="451">
         <img class="t-you" src="assets/title-you.webp" alt="NOT YOU." width="1400" height="450">
       </h1>
-      <p class="hero-kicker">Art Basel X Origins 2026</p>
+      <p class="hero-kicker">Miami Art Week X Origins 2026</p>
       <div class="hero-meta on-ink">
-        <span class="date-chip">SAT 12.05 · MIAMI</span>
+        <span class="date-chip">THU 12.03 · 8 PM · MIAMI</span>
         <a class="btn" href="#next" data-tickets><span class="lbl">Get tickets</span></a>
         <button class="btn btn-paper" type="button" data-listen data-on="Stop the sound" data-off="Press listen" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="lbl">Press listen</span></button>
       </div>
@@ -567,7 +582,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
 <section class="band ink tapes" aria-label="Just listen until it looks different. Underground house, sensory experience, fashion, live music.">
   <div class="tear" data-c="black"></div>
   <div class="tape tape-pink" aria-hidden="true"><div class="tape-track" data-dir="-1"><span>Just listen until it looks different</span><span>Not who? Not you.</span></div></div>
-  <div class="tape tape-lime" aria-hidden="true"><div class="tape-track" data-dir="1"><span>Underground house</span><span>Sensory experience</span><span>Fashion</span><span>Live music</span><span>Art Basel X Origins</span><span>12.05.26</span></div></div>
+  <div class="tape tape-lime" aria-hidden="true"><div class="tape-track" data-dir="1"><span>Underground house</span><span>Sensory experience</span><span>Fashion</span><span>Live music</span><span>Miami Art Week X Origins</span><span>Thur 12.03.26</span><span>179 NW 25th St, Wynwood</span></div></div>
 </section>
 
 <section class="band paper next" id="next" aria-labelledby="next-h">
@@ -576,38 +591,45 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
     <div class="masthead">
       <span class="mh-ear">Issue No. 01<b>Price: one second look</b></span>
       <span class="mh-title">The Perspective Issue</span>
-      <span class="mh-ear r">Miami, Saturday<b>December 5, 2026</b></span>
+      <span class="mh-ear r">Miami, Thursday<b>December 3, 2026</b></span>
     </div>
     <div class="mh-rule"></div>
     <div class="front">
       <div class="front-main">
         <p class="kicker k-pink">Next event</p>
-        <h2 class="front-h" id="next-h">Art Basel <span>X Origins</span></h2>
-        <p class="deck">Issue 01 lands in Miami during Art Week. Underground house, living art and a room that changes when you look again.</p>
+        <h2 class="front-h" id="next-h">Miami Art Week <span>X Origins</span></h2>
+        <p class="deck">Issue 01 lands at Origins in Wynwood during Miami Art Week. Underground house, living art and a room that changes when you look again.</p>
         <div>
-          <div class="count" id="count" aria-label="Countdown to Saturday, December 5">
+          <div class="count" id="count" aria-label="Countdown to Thursday, December 3, 8 PM">
             <div class="cell"><b data-u="d">00</b><small>Days</small></div>
             <div class="cell"><b data-u="h">00</b><small>Hours</small></div>
             <div class="cell"><b data-u="m">00</b><small>Min</small></div>
             <div class="cell"><b data-u="s">00</b><small>Sec</small></div>
             <p class="count-done" id="countDone">Tonight.</p>
           </div>
-          <p class="count-note" id="countNote" style="margin-top:12px">Until Saturday 12.05</p>
+          <p class="count-note" id="countNote" style="margin-top:12px">Until Thursday 12.03 · 8 PM</p>
         </div>
         <dl class="facts">
-          <dt>Date</dt><dd>Saturday, December 5, 2026</dd>
+          <dt>Date</dt><dd>Thursday, December 3, 2026</dd>
+          <dt>Time</dt><dd>8 PM to AM???</dd>
           <dt>City</dt><dd>Miami, during Art Week</dd>
-          <dt>Venue</dt><dd>To be announced</dd>
+          <dt>Venue</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Origins+Miami+179+NW+25th+St+Miami+FL+33127" target="_blank" rel="noopener">Origins Miami, 179 NW 25th St, Wynwood ↗</a></dd>
           <dt>Sound</dt><dd>Underground house, deep and hypnotic</dd>
         </dl>
         <div class="ctas">
           <a class="btn" href="#next" data-tickets><span class="lbl">Get tickets</span></a>
-          <a class="btn btn-paper" href="#music">See the running order</a>
+          <a class="btn btn-paper" href="#music">See the lineup</a>
         </div>
       </div>
       <figure class="front-side">
-        <img class="lineup" src="assets/lineup.webp" alt="Lineup: Zouhiar, Xonia, Keith B2B Mita, Ivanna B2B Dani T, Franky" width="820" height="837" loading="lazy">
-        <p class="side-strip tagstrip">Sensory&nbsp;experience&nbsp;| Fashion&nbsp;| Live&nbsp;music</p>
+        <div class="lineup-card" role="img" aria-label="Lineup: Zouhiar, Xonya, Franky De Rey, Sazu, Ivanna Loya B2B Dani T">
+          <p class="ln">Zouhiar</p>
+          <p class="ln">Xonya</p>
+          <p class="ln">Franky De Rey</p>
+          <p class="ln">Sazu</p>
+          <p class="ln">Ivanna Loya <i>B2B</i> Dani T</p>
+        </div>
+        <p class="side-strip tagstrip"><span class="ts-in">Sensory&nbsp;experience&nbsp;| Fashion&nbsp;| Live&nbsp;music</span></p>
         <figcaption>The lineup, Issue 01</figcaption>
       </figure>
     </div>
@@ -663,15 +685,15 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
 
   <div class="wrap order-wrap">
     <div class="order-head">
-      <h3 class="h-md">The night, in order</h3>
-      <p class="kicker k-pink">Saturday 12.05 · Miami</p>
+      <h3 class="h-md">The lineup</h3>
+      <p class="kicker k-pink">Thursday 12.03 · 8 PM · Origins Miami</p>
     </div>
     <ol class="order">
-      <li><span class="o-time">4 TO 5</span><span class="o-name">Zouhiar</span><span class="o-note">Arrival and discovery.</span></li>
-      <li><span class="o-time">5 TO 6</span><span class="o-name">Xonia</span><span class="o-note">The room begins to shift.</span></li>
-      <li><span class="o-time">6 TO 8</span><span class="o-name">Keith <i>B2B</i> Mita</span><span class="o-note">The dance floor builds.</span></li>
-      <li><span class="o-time">8 TO 9:30</span><span class="o-name">Ivanna <i>B2B</i> Dani T</span><span class="o-note">A shared set.</span></li>
-      <li><span class="o-time">9:30 TO 11</span><span class="o-name">Franky</span><span class="o-note">The closing chapter.</span></li>
+      <li><span class="o-time">NO. 01</span><span class="o-name">Zouhiar</span><span class="o-note">Arrival and discovery.</span></li>
+      <li><span class="o-time">NO. 02</span><span class="o-name">Xonya</span><span class="o-note">The room begins to shift.</span></li>
+      <li><span class="o-time">NO. 03</span><span class="o-name">Franky De Rey</span><span class="o-note">The dance floor builds.</span></li>
+      <li><span class="o-time">NO. 04</span><span class="o-name">Sazu</span><span class="o-note">Deeper, slower, closer.</span></li>
+      <li><span class="o-time">NO. 05</span><span class="o-name">Ivanna Loya <i>B2B</i> Dani T</span><span class="o-note">A shared set.</span></li>
     </ol>
   </div>
 </section>
@@ -747,7 +769,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
         <div><a class="btn" data-ig href="https://www.instagram.com/ivanna.loya/" target="_blank" rel="noopener">Apply to vend ↗</a></div>
       </article>
       <article class="ad"><span class="ad-tag">For trade</span><h3>One first impression.</h3><p>Barely used. Will swap for a second look.</p></article>
-      <article class="ad"><span class="ad-tag">Now showing</span><h3>Art Basel X Origins</h3><p>Issue 01 lands in Miami during Art Week. Saturday, December 5.</p></article>
+      <article class="ad"><span class="ad-tag">Now showing</span><h3>Miami Art Week X Origins</h3><p>Issue 01 lands in Wynwood during Art Week. Thursday, December 3, 8 PM.</p></article>
       <article class="ad"><span class="ad-tag">Lost</span><h3>The version of you that walked in.</h3><p>Last seen near the booth around 9:30. No reward. You won't need it back.</p></article>
       <article class="ad"><span class="ad-tag">Notice</span><h3>The newspaper stand is open.</h3><p>Pick up the publication, prints and collectible artwork on your way out.</p></article>
       <article class="ad ad-wide">
@@ -771,7 +793,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
       <li class="issue is-next" id="issue1">
         <span class="i-no">NO. 01</span>
         <span class="i-title">The Perspective Issue</span>
-        <span class="i-where">Art Basel X Origins · Miami · Sat 12.05.26</span>
+        <span class="i-where">Miami Art Week X Origins · Wynwood · Thur 12.03.26</span>
         <span class="i-tag">Next</span>
       </li>
       <li class="issue is-redacted" tabindex="0">
@@ -841,7 +863,7 @@ const SITE = {
   tickets: '',                                        // paste the ticket link here; empty shows "Tickets drop soon"
   instagram: 'https://www.instagram.com/ivanna.loya/', // swap for the party's own account when it exists
   instagramLabel: '@ivanna.loya',
-  eventStart: '2026-12-05T00:00:00-05:00',            // countdown target (Miami time)
+  eventStart: '2026-12-03T20:00:00-05:00',            // countdown target: Thu Dec 3 2026, 8 PM Miami time
 };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -952,7 +974,7 @@ function tickCount() {
     countEl.classList.add('done');
     const sameDay = diff > -86400000;
     countDone.textContent = sameDay ? 'Tonight.' : 'It already looks different.';
-    countNote.textContent = sameDay ? 'Saturday 12.05 · Miami' : 'See you at the next issue';
+    countNote.textContent = sameDay ? 'Thursday 12.03 · Origins Miami' : 'See you at the next issue';
     return;
   }
   const s = Math.floor(diff / 1000);
@@ -1436,6 +1458,23 @@ if (RM) {
 } else {
   requestAnimationFrame(frame);
 }
+})();
+</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="inkRough"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<script>
+/* lineup card: each name grows to fill the paper, then the stack shrinks to fit its height */
+(() => {
+  const card = document.querySelector('.lineup-card'); if (!card) return;
+  const lines = [...card.querySelectorAll('.ln')];
+  function fit() {
+    const cs = getComputedStyle(card), w = card.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const h = card.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom), cap = w * 0.25;
+    lines.forEach(l => { l.style.fontSize = '100px'; l.style.fontSize = Math.min(cap, 100 * w / l.scrollWidth) + 'px'; });
+    const total = lines.reduce((a, l) => a + l.offsetHeight, 0);
+    if (total > h) lines.forEach(l => { l.style.fontSize = parseFloat(l.style.fontSize) * h / total + 'px'; });
+  }
+  fit(); addEventListener('resize', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>
 </body>
