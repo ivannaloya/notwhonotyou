@@ -298,6 +298,32 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
 .order li:hover .o-ig{color:var(--ink)}
 
 /* artist feature */
+/* ===== artist highlights ===== */
+.artists{padding-block:clamp(80px,9vw,140px);overflow-x:clip}
+.artists::before{content:"";position:absolute;inset:0;background:url(assets/newsprint.webp) center/600px auto;opacity:.12;mix-blend-mode:multiply;pointer-events:none}
+.artists .wrap{position:relative}
+.hl-pink{color:var(--pink)}
+.artists-head{display:flex;flex-direction:column;gap:16px;max-width:900px;margin-bottom:clamp(40px,5vw,72px)}
+.artists-head .lede{font-family:var(--f-serif);font-style:italic;font-size:clamp(18px,1.6vw,22px);max-width:44ch}
+.a-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,64px) clamp(22px,3vw,48px)}
+.a-card{display:flex;flex-direction:column;gap:10px;min-width:0}
+.a-photo{position:relative;margin:0 0 8px;background:var(--paper-hi);padding:10px 10px 34px;box-shadow:0 14px 26px rgba(0,0,0,.18);transform:rotate(-1.6deg);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.a-card:nth-child(even) .a-photo{transform:rotate(1.4deg)}
+.a-card:nth-child(3n) .a-photo{transform:rotate(-.6deg)}
+.a-photo::before{content:"";position:absolute;left:50%;top:-12px;width:38%;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(163,255,18,.72);mix-blend-mode:multiply;z-index:2}
+.a-card:nth-child(even) .a-photo::before{background:rgba(255,20,147,.55);transform:translateX(-50%) rotate(4deg)}
+.a-photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:grayscale(1) contrast(1.12);transition:filter .5s}
+.a-card:hover .a-photo{transform:rotate(0) translateY(-6px);box-shadow:0 22px 34px rgba(0,0,0,.24)}
+.a-card:hover .a-photo img{filter:none}
+@media (hover:none){.a-photo img{filter:none}}
+.a-stamp{position:absolute;right:-10px;bottom:14px;z-index:3;font-family:var(--f-sans);font-weight:900;font-stretch:125%;font-size:15px;letter-spacing:.16em;color:#fff;background:var(--pink);padding:6px 10px;transform:rotate(-6deg)}
+.a-tag{font-family:var(--f-sans);font-weight:800;font-stretch:125%;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--pink)}
+.a-name{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(40px,4.4vw,68px);line-height:.92}
+.a-bio{font-size:17px;line-height:1.58;max-width:46ch}
+.a-ig{align-self:flex-start;margin-top:4px;font-family:var(--f-sans);font-weight:800;font-stretch:120%;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--pink);padding-bottom:2px}
+.a-ig:hover{color:var(--pink)}
+@media (max-width:1080px){.a-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.a-grid{grid-template-columns:minmax(0,1fr)}.a-photo{max-width:420px}}
 .feature{padding-block:clamp(80px,9vw,140px);overflow-x:clip}
 .feature::before{content:"";position:absolute;inset:0;background:url(assets/newsprint.webp) center/600px auto;opacity:.12;mix-blend-mode:multiply;pointer-events:none}
 .feature-grid{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,90px);align-items:center}
@@ -529,6 +555,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
       <li><a href="#next">Next event</a></li>
       <li><a href="#story">Story</a></li>
       <li><a href="#music">Music</a></li>
+      <li><a href="#artists">Artists</a></li>
       <li><a href="#art">Art</a></li>
       <li><a href="#brands">Brands</a></li>
       <li><a href="#events">Events</a></li>
@@ -543,6 +570,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
     <a href="#next">Next event</a>
     <a href="#story">Story</a>
     <a href="#music">Music</a>
+    <a href="#artists">Artists</a>
     <a href="#art">Art</a>
     <a href="#brands">Brands</a>
     <a href="#events">Events</a>
@@ -703,9 +731,64 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
       <li><span class="o-time">NO. 01</span><span class="o-name">Zouhair</span><span class="o-note">Arrival and discovery.<a class="o-ig" href="https://www.instagram.com/zouhair.wav/" target="_blank" rel="noopener">@zouhair.wav ↗</a></span></li>
       <li><span class="o-time">NO. 02</span><span class="o-name">Xonya</span><span class="o-note">The room begins to shift.<a class="o-ig" href="https://www.instagram.com/xonya.music/" target="_blank" rel="noopener">@xonya.music ↗</a></span></li>
       <li><span class="o-time">NO. 03</span><span class="o-name">Franky De Rey</span><span class="o-note">The dance floor builds.<a class="o-ig" href="https://www.instagram.com/frankyderey/" target="_blank" rel="noopener">@frankyderey ↗</a></span></li>
-      <li><span class="o-time">NO. 04</span><span class="o-name">Sazu</span><span class="o-note">Deeper, slower, closer.</span></li>
-      <li><span class="o-time">NO. 05</span><span class="o-name o-head"><span class="o-l">Ivanna Loya</span><span class="o-l"><i>B2B</i> Dani T</span></span><span class="o-note">A shared set.<a class="o-ig" href="https://www.instagram.com/ivanna.loya/" target="_blank" rel="noopener">@ivanna.loya ↗</a></span></li>
+      <li><span class="o-time">NO. 04</span><span class="o-name">Sazu</span><span class="o-note">Deeper, slower, closer.<a class="o-ig" href="https://www.instagram.com/official.sazudj/" target="_blank" rel="noopener">@official.sazudj ↗</a></span></li>
+      <li><span class="o-time">NO. 05</span><span class="o-name o-head"><span class="o-l">Ivanna Loya</span><span class="o-l"><i>B2B</i> Dani T</span></span><span class="o-note">A shared set.<a class="o-ig" href="https://www.instagram.com/ivanna.loya/" target="_blank" rel="noopener">@ivanna.loya ↗</a><a class="o-ig" href="https://www.instagram.com/daniela.torres/" target="_blank" rel="noopener">@daniela.torres ↗</a></span></li>
     </ol>
+  </div>
+</section>
+
+<section class="band paper artists" id="artists" aria-labelledby="artists-h">
+  <div class="tear" data-c="paper"></div>
+  <div class="wrap">
+    <div class="artists-head">
+      <p class="kicker k-pink">Artist highlights · Thursday 12.03</p>
+      <h2 class="h-xl" id="artists-h">Meet the <span class="hl-pink">lineup</span></h2>
+      <p class="lede">Six selectors, one room. Look closer at who is playing before the lights go down.</p>
+    </div>
+    <div class="a-grid">
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/zouhair.webp" alt="Zouhair" width="640" height="640" loading="lazy"></figure>
+        <p class="a-tag">Tech house · Rollers</p>
+        <h3 class="a-name">Zouhair</h3>
+        <p class="a-bio">A Miami selector who lives in rollers and tech house, heavy on the bass and built for the end of the night. Fresh off his Sin Verguenza EP, he hosted Sunnyside Radio Ep. 036, has played Joia Beach and just dropped a Can't Get Enough edit with Enrico Palermo.</p>
+        <a class="a-ig" href="https://www.instagram.com/zouhair.wav/" target="_blank" rel="noopener">@zouhair.wav ↗</a>
+      </article>
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/xonya.webp" alt="Xonya" width="640" height="640" loading="lazy"></figure>
+        <p class="a-tag">House · MIRAGE Society</p>
+        <h3 class="a-name">Xonya</h3>
+        <p class="a-bio">Miami DJ, dancer and founder of MIRAGE Society. Xonya plays house across the city's best rooms, from M2 and EDGE to Factory Town and Do Not Sit On The Furniture, and has carried the sound up to the rooftops of New York.</p>
+        <a class="a-ig" href="https://www.instagram.com/xonya.music/" target="_blank" rel="noopener">@xonya.music ↗</a>
+      </article>
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/franky.webp" alt="Franky De Rey" width="640" height="640" loading="lazy"></figure>
+        <p class="a-tag">Vibe curator · Gods Got Us</p>
+        <h3 class="a-name">Franky De Rey</h3>
+        <p class="a-bio">He came up in Philadelphia with a residency at NOTO, then broke through in Miami with Factory Town, FIFA Fan Festival and his debut at The Ground at Club Space. He has played sold out shows with FISHER, Illenium and Malaa, and throws parties under his label Gods Got Us Recordings.</p>
+        <a class="a-ig" href="https://www.instagram.com/frankyderey/" target="_blank" rel="noopener">@frankyderey ↗</a>
+      </article>
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/sazu.webp" alt="Sazu" width="640" height="640" loading="lazy"></figure>
+        <p class="a-tag">DJ · Producer · 3AM Theory</p>
+        <h3 class="a-name">Sazu</h3>
+        <p class="a-bio">A Miami DJ and producer repping 3AM Theory. His Speed Up edit went out as a free download with love from Beave, and he is a familiar face behind the decks at Tearoom.</p>
+        <a class="a-ig" href="https://www.instagram.com/official.sazudj/" target="_blank" rel="noopener">@official.sazudj ↗</a>
+      </article>
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/ivanna.webp" alt="Ivanna Loya" width="640" height="640" loading="lazy"><span class="a-stamp" aria-hidden="true">B2B</span></figure>
+        <p class="a-tag">Gentle Chaos · Ten Ibiza</p>
+        <h3 class="a-name">Ivanna Loya</h3>
+        <p class="a-bio">Miami based DJ and producer behind GENTLE CHAOS, a blend of underground tech house, funk and Latin rhythms. With roots in Texas and Mexico, she has supported Mau P at a sold out show, joined the Ten Ibiza agency and held a residency at Vagalume in Tulum.</p>
+        <a class="a-ig" href="https://www.instagram.com/ivanna.loya/" target="_blank" rel="noopener">@ivanna.loya ↗</a>
+      </article>
+      <article class="a-card">
+        <figure class="a-photo"><img src="assets/artists/dani.webp" alt="Dani T" width="640" height="640" loading="lazy"><span class="a-stamp" aria-hidden="true">B2B</span></figure>
+        <p class="a-tag">Sonrizas · Latin tech house</p>
+        <h3 class="a-name">Dani T</h3>
+        <p class="a-bio">One half of the Latina duo Sonrizas, with releases on Divided Souls and Free Your Mind and support from Acraze, MK and Oscar G. Solo, she is a Miami based DJ and producer raised in South Texas, playing with a percussive edge.</p>
+        <a class="a-ig" href="https://www.instagram.com/daniela.torres/" target="_blank" rel="noopener">@daniela.torres ↗</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -837,6 +920,7 @@ section[id],header[id]{scroll-margin-top:calc(var(--nav-h) + env(safe-area-inset
       <ul class="foot-links">
         <li><a href="#next">Next event</a></li>
         <li><a href="#music">Music</a></li>
+        <li><a href="#artists">Artists</a></li>
         <li><a href="#art">Art</a></li>
         <li><a href="#brands">Brands</a></li>
         <li><a data-ig href="https://www.instagram.com/ivanna.loya/" target="_blank" rel="noopener">Instagram ↗</a></li>
